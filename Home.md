@@ -8,6 +8,7 @@
 1. Gridline every `64px`, subdivision `8`.
 1. Construction guides, TBD.
 1. File Handling and Clipboard, if working with pixel art images, **disable** “display bitmaps as anti-aliased images in pixel preview”
+1. Transform palette, align to pixel grid (in flyout)
 
 ### Favorite tools:
 
