@@ -1,3 +1,5 @@
+Apply rasterize filter to top-level layer; no clipping mask and `72ppi`.
+
 ### Pixel setups
 
 1. General, keyboard increment, `1px`
