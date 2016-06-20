@@ -1,5 +1,6 @@
 ### Pixel setups
 
+1. General, keyboard increment, `1px`
 1. General, disable `Anti-aliased Artwork`
 1. General, disable `Transform Pattern Tiles`
 1. Units, pixels. Stroke, pixels. Type, pixels.
