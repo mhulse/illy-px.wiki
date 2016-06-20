@@ -1,9 +1,12 @@
 ### Pixel setups
 
 1. General, disable `Anti-aliased Artwork`
-1. Units, pixels.
+1. General, disable `Transform Pattern Tiles`
+1. Units, pixels. Stroke, pixels. Type, pixels.
 1. Show pixel grid above 600%, toggle this one.
-1. File Handling and Clipboard, if working with pixel art images, enable “display bitmaps as anti-aliased images in pixel preview”
+1. Gridline every `64px`, subdivision `8`.
+1. Construction guides, TBD.
+1. File Handling and Clipboard, if working with pixel art images, **disable** “display bitmaps as anti-aliased images in pixel preview”
 
 ### Favorite tools:
 
